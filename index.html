@@ -3,9 +3,9 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Aryan Kolapkar is an AI engineer building LLM post-training systems, multimodal pipelines, and useful AI products.">
+    <meta name="description" content="Aryan Kolapkar is an AI research engineer working on physical AI, AI model post-training, and evals.">
     <meta name="theme-color" content="#ffffff">
-    <title>Aryan Kolapkar | AI engineer</title>
+    <title>Aryan Kolapkar | AI research engineer</title>
     <script>document.documentElement.classList.add("js");</script>
     <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
     <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
@@ -1953,6 +1953,8 @@
         min-height: 44px;
       }
 
+      .work-link-icon { margin-right: 5px; }
+
       .work-feature figure,
       .work-entry figure {
         min-width: 0;
@@ -1983,6 +1985,11 @@
         background: #191919;
         outline: 1px solid rgb(0 0 0 / 0.1);
         outline-offset: -1px;
+      }
+
+      .work-clips video {
+        width: 100%;
+        aspect-ratio: 4 / 3;
       }
 
       .work-chart { display: block; }
@@ -2035,7 +2042,7 @@
       <nav class="site-nav" aria-label="Primary navigation">
         <a class="nav-link" href="#work">work</a>
         <a class="nav-link" href="#experience">experience</a>
-        <a class="nav-link" href="#notes">notes</a>
+        <a class="nav-link" href="#notes">writings</a>
         <a class="nav-link" href="#hello">hello</a>
       </nav>
     </header>
@@ -2046,7 +2053,7 @@
           <h1 id="intro-heading">Aryan Kolapkar</h1>
           <p class="hero-education">IIT Bombay ’23 · Engineering Physics</p>
           <p class="hero-intro">
-            Hi, I’m Aryan, an <span class="highlight blue">AI/ML engineer</span>. I turn ideas from papers and early prototypes into useful products. My work spans robot learning, LLM post-training, multimodal AI, and evaluation.
+            Hi, I’m Aryan, an <span class="highlight blue">AI research engineer</span>. I turn ideas from papers and early prototypes into useful products. My work spans physical AI, AI model post-training, and evals.
           </p>
 
           <div class="socials" role="group" aria-label="Elsewhere on the internet">
@@ -2098,19 +2105,19 @@
             <article class="work-entry">
               <h4>Pick and place, with feedback</h4>
               <p>I fine-tuned π0.5 on teleoperated demonstrations, then collected human corrections during rollouts for DAgger.</p>
-              <a class="project-link" href="https://huggingface.co/datasets/aryan-kolapkar/PickPlace_AgileXNero_singlearm">dataset card ↗</a>
+              <a class="project-link" href="https://huggingface.co/datasets/aryan-kolapkar/PickPlace_AgileXNero_singlearm"><img class="work-link-icon" src="media/selected-work/hugging-face.png" alt="" width="15" height="14"> dataset card ↗</a>
               <div class="work-clips">
                 <figure>
-                  <video controls playsinline preload="none" width="576" height="1024"
-                    poster="media/robot-learning/pick-and-place.jpg" aria-label="Autonomous pick and place">
-                    <source src="media/robot-learning/pick-and-place.mp4" type="video/mp4">
+                  <video controls playsinline preload="none" width="576" height="432"
+                    poster="media/robot-learning/pick-and-place.jpg?v=2" aria-label="Autonomous pick and place">
+                    <source src="media/robot-learning/pick-and-place.mp4?v=2" type="video/mp4">
                   </video>
                   <figcaption>Autonomous pick and place</figcaption>
                 </figure>
                 <figure>
-                  <video controls playsinline preload="none" width="1024" height="576"
-                    poster="media/robot-learning/teleoperation.jpg" aria-label="Collecting demonstrations by teleoperation">
-                    <source src="media/robot-learning/teleoperation.mp4" type="video/mp4">
+                  <video controls playsinline preload="none" width="752" height="564"
+                    poster="media/robot-learning/teleoperation.jpg?v=2" aria-label="Collecting demonstrations by teleoperation">
+                    <source src="media/robot-learning/teleoperation.mp4?v=2" type="video/mp4">
                   </video>
                   <figcaption>Collecting demonstrations by teleoperation</figcaption>
                 </figure>
@@ -2123,7 +2130,7 @@
             <article class="work-entry">
               <h4>MathReasoner Mini 1.5B</h4>
               <p>I post-trained Qwen 2.5 with SFT, DPO, and GRPO. GSM8K accuracy rose from <strong>54% to 83.7%</strong>.</p>
-              <a class="project-link" href="https://huggingface.co/aryan-kolapkar/MathReasoner-Mini-1.5b">model card ↗</a>
+              <a class="project-link" href="https://huggingface.co/aryan-kolapkar/MathReasoner-Mini-1.5b"><img class="work-link-icon" src="media/selected-work/hugging-face.png" alt="" width="15" height="14"> model card ↗</a>
               <figure>
                 <a class="work-chart" href="media/selected-work/mathreasoner-gsm8k.png" aria-label="View the full-size MathReasoner training graph">
                   <img src="media/selected-work/mathreasoner-gsm8k.png" width="1950" height="1180" loading="lazy" decoding="async"
@@ -2165,20 +2172,19 @@
           <article class="experience-item">
             <span class="experience-period">Aug 2024 – Nov 2025</span>
             <div>
-              <h3>QuickAction AI</h3>
+              <h3>Ran an Agency in Dubai</h3>
               <p>Built production LLM and multimodal systems for education, media, agriculture, and security teams.</p>
             </div>
             <span class="experience-scope"><span>LLMs</span><span>Multimodal AI</span></span>
           </article>
 
           <article class="experience-item">
-            <span class="experience-period" aria-hidden="true"></span>
             <div>
-              <h3>Project Karna</h3>
-              <p class="experience-role">deepfake audio detection</p>
-              <p>Trained audio models for deepfake detection.</p>
+              <h3>Meraki Labs</h3>
+              <p class="experience-role">LLM evals lead</p>
+              <p>Built LLM judges to score agent conversations. Agreement with human reviewers rose from 64% to 93%.</p>
             </div>
-            <span class="experience-scope"><span>Audio AI</span><span>Wav2Vec</span></span>
+            <span class="experience-scope"><span>LLM Evaluation</span></span>
           </article>
 
           <article class="experience-item">
@@ -2196,7 +2202,7 @@
       <section id="notes" class="section reveal" data-index="03" aria-labelledby="notes-heading">
         <span class="section-index" aria-hidden="true">03</span>
         <div class="section-heading">
-          <h2 id="notes-heading">notes</h2>
+          <h2 id="notes-heading">my writings</h2>
         </div>
 
         <div class="notes-list">
