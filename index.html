@@ -1900,6 +1900,22 @@
         .contact-callout { align-items: flex-start; }
       }
 
+      .agency-screenshot { margin: 14px 0 0; }
+      .agency-screenshot img {
+        display: block;
+        width: 100%;
+        height: auto;
+        border-radius: 10px;
+        outline: 1px solid rgb(0 0 0 / 0.1);
+        outline-offset: -1px;
+      }
+
+      .agency-screenshot figcaption {
+        margin-top: 5px;
+        color: var(--muted);
+        font-size: 12px;
+      }
+
       .work-feature,
       .work-columns {
         display: grid;
@@ -2172,8 +2188,13 @@
           <article class="experience-item">
             <span class="experience-period">Aug 2024 – Nov 2025</span>
             <div>
-              <h3>Ran an Agency in Dubai</h3>
-              <p>Built production LLM and multimodal systems for education, media, agriculture, and security teams.</p>
+              <h3>AI Agency In Dubai</h3>
+              <p><strong>1 paid customer, 2 pilots.</strong> Built production LLM and multimodal systems for education, media, agriculture, and security teams.</p>
+              <figure class="agency-screenshot">
+                <img src="media/experience/dubai-drawing-review.jpg" width="1280" height="490" loading="lazy" decoding="async"
+                  alt="Construction drawing review interface showing a marked-up plan and the associated finding.">
+                <figcaption>A drawing review with the relevant Dubai Building Code clause</figcaption>
+              </figure>
             </div>
             <span class="experience-scope"><span>LLMs</span><span>Multimodal AI</span></span>
           </article>
