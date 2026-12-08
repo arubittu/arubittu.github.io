@@ -1899,6 +1899,68 @@
         .contact-callout { align-items: flex-start; }
       }
 
+      .robot-projects {
+        margin-bottom: 24px;
+      }
+
+      .robot-projects-heading {
+        margin: 0 0 10px;
+        font-size: 14px;
+        font-weight: 500;
+      }
+
+      .robot-project {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+        gap: 18px;
+        align-items: start;
+      }
+
+      .robot-project h4 {
+        margin: 0 0 7px;
+        font-size: 15px;
+        font-weight: 500;
+        letter-spacing: -0.02em;
+        text-wrap: balance;
+      }
+
+      .robot-project p {
+        text-wrap: pretty;
+      }
+
+      .robot-project figure {
+        min-width: 0;
+        margin: 0;
+      }
+
+      .robot-project figure + figure {
+        margin-top: 12px;
+      }
+
+      .robot-project video {
+        display: block;
+        width: auto;
+        max-width: 100%;
+        height: auto;
+        max-height: 290px;
+        border-radius: 10px;
+        background: #191919;
+        outline: 1px solid rgb(0 0 0 / 0.1);
+        outline-offset: -1px;
+      }
+
+      .robot-project figcaption {
+        margin-top: 5px;
+        color: var(--muted);
+        font-size: 12px;
+      }
+
+      @media (max-width: 560px) {
+        .robot-project {
+          grid-template-columns: 1fr;
+        }
+      }
+
       @media (prefers-reduced-motion: reduce) {
         html {
           scroll-behavior: auto;
@@ -1937,7 +1999,7 @@
         <div class="hero-copy">
           <h1 id="intro-heading">Aryan Kolapkar</h1>
           <p class="hero-intro">
-            Hi, I’m Aryan, an <span class="highlight blue">AI/ML engineer</span>. I turn ideas from papers and early prototypes into useful products. My work spans LLM post-training, multimodal AI, and evaluation.
+            Hi, I’m Aryan, an <span class="highlight blue">AI/ML engineer</span>. I turn ideas from papers and early prototypes into useful products. My work spans robot learning, LLM post-training, multimodal AI, and evaluation.
           </p>
 
           <div class="socials" role="group" aria-label="Elsewhere on the internet">
@@ -2008,8 +2070,65 @@
         <span class="section-index" aria-hidden="true">03</span>
         <div class="section-heading">
           <h2 id="work-heading">selected work</h2>
-          <p>A few things I’ve had a hand in, from reasoning models to tools used by editors, farmers, and security teams.</p>
+          <p>A few things I’ve had a hand in, from robot learning and reasoning models to tools used by editors, farmers, and security teams.</p>
         </div>
+
+        <section id="robot-learning" class="robot-projects" aria-labelledby="robot-learning-heading">
+          <h3 id="robot-learning-heading" class="robot-projects-heading">Robot learning</h3>
+          <div class="project-list">
+            <article class="project robot-project">
+              <div>
+                <h4>Teaching a robot to plug in a cable</h4>
+                <p>I use residual reinforcement learning to see how little practice a robot needs to plug in a cable.</p>
+              </div>
+              <figure>
+                <video controls playsinline preload="none" width="478" height="850"
+                  poster="media/robot-learning/cable-insertion.jpg" aria-label="Cable insertion on the robot arm">
+                  <source src="media/robot-learning/cable-insertion.mp4" type="video/mp4">
+                </video>
+                <figcaption>Cable insertion on the real arm</figcaption>
+              </figure>
+            </article>
+
+            <article class="project robot-project">
+              <div>
+                <h4>FlowDAgger for robot assembly</h4>
+                <p>I kept π0.5 frozen and trained a copy of its action expert to correct the robot’s moves. On Meta-World’s Assembly task in MuJoCo, the copy solved 66 of 75 matched trials. Full fine-tuning solved 62.</p>
+              </div>
+              <figure>
+                <video controls playsinline preload="none" width="256" height="256"
+                  poster="media/robot-learning/flowdagger-assembly.jpg" aria-label="FlowDAgger in the Assembly simulator">
+                  <source src="media/robot-learning/flowdagger-assembly.mp4" type="video/mp4">
+                </video>
+                <figcaption>Action-copy rollout in simulation</figcaption>
+              </figure>
+            </article>
+
+            <article class="project robot-project">
+              <div>
+                <h4>Pick and place, with feedback</h4>
+                <p>I showed the arm how to pick and place objects, then corrected its mistakes as it ran. I used both sets of examples to train π0.5 with DAgger.</p>
+                <a class="project-link" href="https://huggingface.co/datasets/aryan-kolapkar/PickPlace_AgileXNero_singlearm">dataset card ↗</a>
+              </div>
+              <div>
+                <figure>
+                  <video controls playsinline preload="none" width="576" height="1024"
+                    poster="media/robot-learning/pick-and-place.jpg" aria-label="Autonomous pick and place">
+                    <source src="media/robot-learning/pick-and-place.mp4" type="video/mp4">
+                  </video>
+                  <figcaption>Autonomous pick and place</figcaption>
+                </figure>
+                <figure>
+                  <video controls playsinline preload="none" width="1024" height="576"
+                    poster="media/robot-learning/teleoperation.jpg" aria-label="Collecting demonstrations by teleoperation">
+                    <source src="media/robot-learning/teleoperation.mp4" type="video/mp4">
+                  </video>
+                  <figcaption>Collecting demonstrations by teleoperation</figcaption>
+                </figure>
+              </div>
+            </article>
+          </div>
+        </section>
 
         <div class="project-list">
           <article class="project">
